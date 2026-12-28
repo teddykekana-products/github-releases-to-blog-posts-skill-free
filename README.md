@@ -12,11 +12,11 @@ It drives the open-source engine
 
 | File | What |
 |---|---|
-| `SKILL.md` | When to use the skill, how the engine works, and what correct output looks like |
-| `references/release-context.md` | The structured input every generator reads |
-| `references/content-suite.md` | The artifacts and what each contains |
-| `references/seo-template.md` | The checklist to review a post against |
-| `references/aws-costs.md` | AWS unit prices and cost per run for the deployed variant |
+| `skills/ai-github-repository-blog-generator/SKILL.md` | When to use the skill, how the engine works, and what correct output looks like |
+| `skills/ai-github-repository-blog-generator/references/release-context.md` | The structured input every generator reads |
+| `skills/ai-github-repository-blog-generator/references/content-suite.md` | The artifacts and what each contains |
+| `skills/ai-github-repository-blog-generator/references/seo-template.md` | The checklist to review a post against |
+| `skills/ai-github-repository-blog-generator/references/aws-costs.md` | AWS unit prices and cost per run for the deployed variant |
 
 ## Install
 
@@ -27,8 +27,8 @@ claude plugin marketplace add teddykekana-products/github-releases-to-blog-posts
 claude plugin install github-releases-to-blog-posts@teddykekana-products
 ```
 
-Or copy this folder into `~/.claude/skills/` (or your project's `.claude/skills/`). Cursor and Codex: copy the folder
-into the agent's skills directory. Then clone the engine outside the skill's folder and follow `SKILL.md`.
+Or copy `skills/ai-github-repository-blog-generator/` into `~/.claude/skills/` (or your project's `.claude/skills/`).
+Cursor and Codex: copy that folder into the agent's skills directory. Then clone the engine outside the skill's folder and follow `SKILL.md`.
 
 ## Full version
 

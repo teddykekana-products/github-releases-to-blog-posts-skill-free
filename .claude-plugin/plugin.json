@@ -1,7 +1,7 @@
 {
   "name": "github-releases-to-blog-posts",
   "displayName": "GitHub Releases to Blog Posts",
-  "version": "0.8.4",
+  "version": "0.8.5",
   "description": "Turn a published GitHub release into a grounded blog post, architecture write-up and diagram spec (free version).",
   "author": { "name": "Teddy Kekana", "url": "https://teddykekana.tech" },
   "homepage": "https://github.com/teddykekana-products/github-releases-to-blog-posts-skill-free",
