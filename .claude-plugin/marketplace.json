@@ -1,0 +1,12 @@
+{
+  "name": "teddykekana-products",
+  "description": "Agent skills by Teddy Kekana",
+  "owner": { "name": "Teddy Kekana", "url": "https://teddykekana.tech" },
+  "plugins": [
+    {
+      "name": "github-releases-to-blog-posts",
+      "source": "./",
+      "description": "Turn a published GitHub release into a grounded blog post, architecture write-up and diagram spec (free version)."
+    }
+  ]
+}

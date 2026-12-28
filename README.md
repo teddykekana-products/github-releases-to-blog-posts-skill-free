@@ -20,8 +20,15 @@ It drives the open-source engine
 
 ## Install
 
-Claude Code: copy this folder into `~/.claude/skills/` (or your project's `.claude/skills/`). Then clone the engine
-outside the skill's folder and follow `SKILL.md`.
+Claude Code, as a plugin:
+
+```bash
+claude plugin marketplace add teddykekana-products/github-releases-to-blog-posts-skill-free
+claude plugin install github-releases-to-blog-posts@teddykekana-products
+```
+
+Or copy this folder into `~/.claude/skills/` (or your project's `.claude/skills/`). Cursor and Codex: copy the folder
+into the agent's skills directory. Then clone the engine outside the skill's folder and follow `SKILL.md`.
 
 ## Full version
 
