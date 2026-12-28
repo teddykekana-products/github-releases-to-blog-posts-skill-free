@@ -21,7 +21,8 @@ ways to build one:
   `POST /process` is called.
 - **Standalone API:** `POST /release-context` (with `x-api-key`) builds it and
   saves it to S3 without generating any content.
-- **Locally:** `GITHUB_TOKEN=... go run ./cmd/buildcontext -owner <o> -repo <r> -tag <t> -out ctx.json`
+- **Locally:** `GITHUB_TOKEN=YOUR_GITHUB_TOKEN go run ./cmd/buildcontext -owner <o> -repo <r> -tag <t> -out ctx.json`
+  Load the real key from an environment variable. Never write it out or ask for it in chat.
 - **Fixtures:** `fixtures/*.json` are prebuilt contexts that need no GitHub
   access, for example `fixtures/v0.3.0.json`.
 
