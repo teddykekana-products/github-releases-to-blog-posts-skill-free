@@ -1,0 +1,27 @@
+# Secrets - never commit. .env.example (names only) is allowed.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Dependencies / build
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Generated content - large outputs live in storage (e.g. S3), not git
+output/
+artifacts/
+*.zip
+*.tar.gz
