@@ -1,7 +1,7 @@
 {
   "name": "github-releases-to-blog-posts",
   "displayName": "GitHub Releases to Blog Posts",
-  "version": "0.8.7",
+  "version": "0.8.8",
   "description": "Turn a published GitHub release into a grounded blog post, architecture write-up and diagram spec (free version).",
   "author": {
     "name": "Teddy Kekana",
@@ -18,5 +18,6 @@
   ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/teddykekana-products/github-releases-to-blog-posts-skill-free",
-  "supportUrl": "https://github.com/teddykekana-products/github-releases-to-blog-posts-skill-free"
+  "supportUrl": "https://github.com/teddykekana-products/github-releases-to-blog-posts-skill-free",
+  "privacyPolicyUrl": "https://github.com/teddykekana-products/github-releases-to-blog-posts-skill-free/blob/main/PRIVACY.md"
 }

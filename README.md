@@ -43,6 +43,8 @@ Personal data: the Release Context includes commit author names and the release 
 GitHub shows them. No email addresses are collected. Output files (the context JSON and the Markdown) are written
 only to your own machine, in the folder you choose.
 
+See [PRIVACY.md](PRIVACY.md) for the full privacy policy.
+
 ## Full version
 
 The full version adds the `generate_blog.py` wrapper (provider choice, dry runs, reusing a blog, repository-level
