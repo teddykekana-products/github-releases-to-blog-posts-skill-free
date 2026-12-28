@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "github-releases-to-blog-posts",
-  "version": "0.8.6",
+  "version": "0.8.7",
   "description": "Turn a published GitHub release into a grounded blog post, architecture write-up and diagram spec (free version).",
   "author": {
     "name": "Teddy Kekana",

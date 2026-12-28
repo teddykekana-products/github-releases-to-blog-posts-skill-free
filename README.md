@@ -30,6 +30,19 @@ claude plugin install github-releases-to-blog-posts@teddykekana-products
 Or copy `skills/ai-github-repository-blog-generator/` into `~/.claude/skills/` (or your project's `.claude/skills/`).
 Cursor and Codex: copy that folder into the agent's skills directory. Then clone the engine outside the skill's folder and follow `SKILL.md`.
 
+## Data and services
+
+The skill itself stores nothing and has no server. When you run the engine it follows:
+
+| Service | What is sent | When |
+|---|---|---|
+| GitHub API (`api.github.com`) | Requests for the repository you name: README, docs, commits, changed files and the release | Every run, with your `GITHUB_TOKEN` |
+| Claude, through the provider you choose: Claude Code (`claude -p`), the Anthropic API, or Amazon Bedrock in your AWS account | The Release Context (repository content, commit messages, commit author names and the release author's GitHub username) and the prompts | Every run that generates content; `--repo-level` and building the context make no model call |
+
+Personal data: the Release Context includes commit author names and the release author's GitHub username, as
+GitHub shows them. No email addresses are collected. Output files (the context JSON and the Markdown) are written
+only to your own machine, in the folder you choose.
+
 ## Full version
 
 The full version adds the `generate_blog.py` wrapper (provider choice, dry runs, reusing a blog, repository-level
